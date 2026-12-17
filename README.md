@@ -58,87 +58,87 @@ The global **Developer API Platform & API Management market** is estimated at **
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending).
+Sorted by GitHub_Stars (descending).
 
-- **[Hoppscotch](https://github.com/hoppscotch/hoppscotch)** [![GitHub stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=social&color=white)](https://github.com/hoppscotch/hoppscotch/stargazers)  
+- **[Hoppscotch](https://github.com/hoppscotch/hoppscotch)** [![GitHub_Stars](https://img.shields.io/github/stars/hoppscotch/hoppscotch?style=social&color=white)](https://github.com/hoppscotch/hoppscotch/stargazers)  
   Lightweight, ultra-fast open-source API development ecosystem offering a sleek web and desktop interface for testing REST, GraphQL, WebSocket, SSE, and MQTT endpoints.
 
-- **[Docusaurus](https://github.com/facebook/docusaurus)** [![GitHub stars](https://img.shields.io/github/stars/facebook/docusaurus?style=social&color=white)](https://github.com/facebook/docusaurus/stargazers)  
+- **[Docusaurus](https://github.com/facebook/docusaurus)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/docusaurus?style=social&color=white)](https://github.com/facebook/docusaurus/stargazers)  
   Modern open-source static site generator frequently paired with `docusaurus-plugin-openapi-docs` to build comprehensive, versioned developer portals and API hubs.
 
-- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Cloud-native application proxy and API gateway that automatically discovers services, routes HTTP/TCP/gRPC traffic, and manages Let's Encrypt TLS certificates dynamically.
 
-- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
+- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub_Stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
   Fast, Git-friendly, offline-first open-source API client storing API collections directly in plain-text `.bru` files on your filesystem—eliminating cloud sync lock-in.
 
-- **[Kong Gateway (OSS)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (OSS)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native, high-performance open-source API gateway built on NGINX and LuaJIT featuring a rich plugin ecosystem for rate limiting, authentication, transformations, and observability.
 
-- **[Insomnia](https://github.com/Kong/insomnia)** [![GitHub stars](https://img.shields.io/github/stars/Kong/insomnia?style=social&color=white)](https://github.com/Kong/insomnia/stargazers)  
+- **[Insomnia](https://github.com/Kong/insomnia)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/insomnia?style=social&color=white)](https://github.com/Kong/insomnia/stargazers)  
   Popular cross-platform open-source API design and debugging client supporting REST, GraphQL, gRPC, OpenAPI linting, and Git-based local collaboration.
 
-- **[Backstage (Spotify)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+- **[Backstage (Spotify)](https://github.com/backstage/backstage)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   CNCF open-source framework for building internal developer portals featuring built-in API catalog plugins for discovering, documenting, and governing REST, GraphQL, and gRPC APIs.
 
-- **[Grafana k6](https://github.com/grafana/k6)** [![GitHub stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
+- **[Grafana k6](https://github.com/grafana/k6)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
   Modern open-source load and performance testing tool using JavaScript to benchmark API throughput, latency percentiles, and SLOs.
 
-- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   High-performance open-source engine that instantly generates real-time GraphQL and REST APIs with fine-grained RBAC over existing databases.
 
-- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   High-performance C++ distributed edge and service proxy powering modern cloud-native API gateways, service meshes, and gRPC load balancing.
 
-- **[Swagger UI](https://github.com/swagger-api/swagger-ui)** [![GitHub stars](https://img.shields.io/github/stars/swagger-api/swagger-ui?style=social&color=white)](https://github.com/swagger-api/swagger-ui/stargazers)  
+- **[Swagger UI](https://github.com/swagger-api/swagger-ui)** [![GitHub_Stars](https://img.shields.io/github/stars/swagger-api/swagger-ui?style=social&color=white)](https://github.com/swagger-api/swagger-ui/stargazers)  
   Industry-standard open-source tool for visualizing and interacting with OpenAPI 3.x and Swagger specifications directly in any browser.
 
-- **[Redoc](https://github.com/Redocly/redoc)** [![GitHub stars](https://img.shields.io/github/stars/Redocly/redoc?style=social&color=white)](https://github.com/Redocly/redoc/stargazers)  
+- **[Redoc](https://github.com/Redocly/redoc)** [![GitHub_Stars](https://img.shields.io/github/stars/Redocly/redoc?style=social&color=white)](https://github.com/Redocly/redoc/stargazers)  
   Clean, responsive, three-panel open-source OpenAPI reference documentation generator widely used to publish fast, searchable static API docs.
 
-- **[Yaak](https://github.com/mountain-loop/yaak)** [![GitHub stars](https://img.shields.io/github/stars/mountain-loop/yaak?style=social&color=white)](https://github.com/mountain-loop/yaak/stargazers)  
+- **[Yaak](https://github.com/mountain-loop/yaak)** [![GitHub_Stars](https://img.shields.io/github/stars/mountain-loop/yaak?style=social&color=white)](https://github.com/mountain-loop/yaak/stargazers)  
   Fast, local-first, offline desktop API client built with Rust and Tauri supporting REST, GraphQL, Server-Sent Events (SSE), and gRPC.
 
-- **[Hurl](https://github.com/Orange-OpenSource/hurl)** [![GitHub stars](https://img.shields.io/github/stars/Orange-OpenSource/hurl?style=social&color=white)](https://github.com/Orange-OpenSource/hurl/stargazers)  
+- **[Hurl](https://github.com/Orange-OpenSource/hurl)** [![GitHub_Stars](https://img.shields.io/github/stars/Orange-OpenSource/hurl?style=social&color=white)](https://github.com/Orange-OpenSource/hurl/stargazers)  
   Lightning-fast command-line tool written in Rust and powered by libcurl for running and chaining HTTP requests and declarative API assertions defined in plain text.
 
-- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Dynamic, real-time, high-performance open-source API gateway built on NGINX and etcd offering hot-reloading plugins, multi-protocol support (HTTP, gRPC, Dubbo, MQTT), and OpenTelemetry integration.
 
-- **[Scalar](https://github.com/scalar/scalar)** [![GitHub stars](https://img.shields.io/github/stars/scalar/scalar?style=social&color=white)](https://github.com/scalar/scalar/stargazers)  
+- **[Scalar](https://github.com/scalar/scalar)** [![GitHub_Stars](https://img.shields.io/github/stars/scalar/scalar?style=social&color=white)](https://github.com/scalar/scalar/stargazers)  
   Modern, open-source interactive API documentation renderer and REST API client built from OpenAPI/Swagger specifications with built-in code snippets and dark-mode UI.
 
-- **[Tyk Gateway (Open Source)](https://github.com/TykTechnologies/tyk)** [![GitHub stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
+- **[Tyk Gateway (Open Source)](https://github.com/TykTechnologies/tyk)** [![GitHub_Stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
   Lightweight, high-throughput open-source API gateway written in Go supporting REST, GraphQL federation, gRPC, OAuth 2.0/OIDC, rate limiting, and developer portal integration.
 
-- **[Mockoon](https://github.com/mockoon/mockoon)** [![GitHub stars](https://img.shields.io/github/stars/mockoon/mockoon?style=social&color=white)](https://github.com/mockoon/mockoon/stargazers)  
+- **[Mockoon](https://github.com/mockoon/mockoon)** [![GitHub_Stars](https://img.shields.io/github/stars/mockoon/mockoon?style=social&color=white)](https://github.com/mockoon/mockoon/stargazers)  
   Easiest-to-use open-source cross-platform desktop and CLI API mocking application enabling developers to spin up realistic REST/CRUD mock servers in seconds without remote deployment.
 
-- **[WireMock](https://github.com/wiremock/wiremock)** [![GitHub stars](https://img.shields.io/github/stars/wiremock/wiremock?style=social&color=white)](https://github.com/wiremock/wiremock/stargazers)  
+- **[WireMock](https://github.com/wiremock/wiremock)** [![GitHub_Stars](https://img.shields.io/github/stars/wiremock/wiremock?style=social&color=white)](https://github.com/wiremock/wiremock/stargazers)  
   Flexible, battle-tested open-source API mocking and service virtualization tool supporting stateful behavior, fault injection, request matching, and record-and-playback.
 
-- **[Prism (Stoplight)](https://github.com/stoplightio/prism)** [![GitHub stars](https://img.shields.io/github/stars/stoplightio/prism?style=social&color=white)](https://github.com/stoplightio/prism/stargazers)  
+- **[Prism (Stoplight)](https://github.com/stoplightio/prism)** [![GitHub_Stars](https://img.shields.io/github/stars/stoplightio/prism?style=social&color=white)](https://github.com/stoplightio/prism/stargazers)  
   Open-source HTTP mock and contract-testing proxy server that generates realistic dynamic responses directly from OpenAPI v2/v3 specifications.
 
-- **[GraphQL Mesh (The Guild)](https://github.com/ardatan/graphql-mesh)** [![GitHub stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
+- **[GraphQL Mesh (The Guild)](https://github.com/ardatan/graphql-mesh)** [![GitHub_Stars](https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white)](https://github.com/ardatan/graphql-mesh/stargazers)  
   Open-source API federation gateway allowing developers to query REST, OpenAPI, gRPC, SOAP, and SQL sources as a unified GraphQL API.
 
-- **[Spectral (Stoplight)](https://github.com/stoplightio/spectral)** [![GitHub stars](https://img.shields.io/github/stars/stoplightio/spectral?style=social&color=white)](https://github.com/stoplightio/spectral/stargazers)  
+- **[Spectral (Stoplight)](https://github.com/stoplightio/spectral)** [![GitHub_Stars](https://img.shields.io/github/stars/stoplightio/spectral?style=social&color=white)](https://github.com/stoplightio/spectral/stargazers)  
   Flexible open-source JSON/YAML linter with out-of-the-box rulesets for enforcing OpenAPI, AsyncAPI, and organizational API style guides in CI/CD.
 
-- **[KrakenD](https://github.com/krakend/krakend-ce)** [![GitHub stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers)  
+- **[KrakenD](https://github.com/krakend/krakend-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers)  
   Stateless, ultra-high-performance open-source API gateway and Backend-for-Frontend (BFF) aggregator written in Go that merges, filters, and transforms multiple microservices into a single endpoint.
 
-- **[Step CI](https://github.com/stepci/stepci)** [![GitHub stars](https://img.shields.io/github/stars/stepci/stepci?style=social&color=white)](https://github.com/stepci/stepci/stargazers)  
+- **[Step CI](https://github.com/stepci/stepci)** [![GitHub_Stars](https://img.shields.io/github/stars/stepci/stepci?style=social&color=white)](https://github.com/stepci/stepci/stargazers)  
   Open-source API testing and quality assurance framework supporting REST, GraphQL, gRPC, and OpenAPI contract validation in CI/CD pipelines using YAML/JSON workflows.
 
-- **[Restish](https://github.com/danielgtaylor/restish)** [![GitHub stars](https://img.shields.io/github/stars/danielgtaylor/restish?style=social&color=white)](https://github.com/danielgtaylor/restish/stargazers)  
+- **[Restish](https://github.com/danielgtaylor/restish)** [![GitHub_Stars](https://img.shields.io/github/stars/danielgtaylor/restish?style=social&color=white)](https://github.com/danielgtaylor/restish/stargazers)  
   Auto-discovering CLI client for interacting with RESTful APIs using OpenAPI specifications, built-in OAuth2 flows, and JMESPath filtering.
 
-- **[Gravitee API Management](https://github.com/gravitee-io/gravitee-api-management)** [![GitHub stars](https://img.shields.io/github/stars/gravitee-io/gravitee-api-management?style=social&color=white)](https://github.com/gravitee-io/gravitee-api-management/stargazers)  
+- **[Gravitee API Management](https://github.com/gravitee-io/gravitee-api-management)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitee-io/gravitee-api-management?style=social&color=white)](https://github.com/gravitee-io/gravitee-api-management/stargazers)  
   Flexible, event-native open-source API management platform combining an API gateway, design studio, developer portal, and async API broker support (Kafka, MQTT, WebSockets).
 
-- **[AsyncAPI Studio](https://github.com/asyncapi/studio)** [![GitHub stars](https://img.shields.io/github/stars/asyncapi/studio?style=social&color=white)](https://github.com/asyncapi/studio/stargazers)  
+- **[AsyncAPI Studio](https://github.com/asyncapi/studio)** [![GitHub_Stars](https://img.shields.io/github/stars/asyncapi/studio?style=social&color=white)](https://github.com/asyncapi/studio/stargazers)  
   Open-source specification and tooling ecosystem for designing, validating, and generating interactive documentation and code for event-driven APIs (Kafka, AMQP, WebSockets).
 
 ---
